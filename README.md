@@ -16,14 +16,16 @@ Make the script as fast as you can. The report must stay **exactly the same**, c
 
 ## Rules
 
-- This is a **solo** challenge. You work alone, in a private copy of this repository. We will show how when the challenge opens.
+- This is a **solo** challenge. You work alone, in your own fork of this repository.
 - Python standard library only: no extra packages.
 - The benchmark script decides. It measures the time and checks that your report is the same as the original one.
-- Don't share your solution before the review.
+- **Fair play:** read other people's answer issues only after you have posted yours.
 
 ## What you hand in
 
-- your faster script
+[Open your answer issue](https://github.com/medsez-wecode/wecode-cc-challange-4/issues/new?template=answer.yml) with:
+
+- a link to your faster script in your fork
 - the benchmark result on your computer, before and after
 - a short note: what was slow, and why your version is faster
 
