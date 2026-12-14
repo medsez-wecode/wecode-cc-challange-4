@@ -1,0 +1,49 @@
+name: My answer
+description: Hand in your faster script. One issue per person.
+title: "Answer: your name"
+labels: ["answer"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Work alone. Read other people's answers only after you have posted yours.
+  - type: input
+    id: code
+    attributes:
+      label: Your code
+      description: The link to your faster script in your fork.
+      placeholder: https://github.com/your-name/wecode-cc-challange-4
+    validations:
+      required: true
+  - type: textarea
+    id: benchmark
+    attributes:
+      label: Benchmark
+      description: The benchmark result on your computer, before and after. Paste what the benchmark script prints.
+      render: text
+    validations:
+      required: true
+  - type: input
+    id: computer
+    attributes:
+      label: Your computer
+      description: Your computer and your Python version.
+      placeholder: MacBook Air M2, Python 3.12
+  - type: textarea
+    id: why
+    attributes:
+      label: Why is it faster?
+      description: What was slow, and why is your version faster?
+    validations:
+      required: true
+  - type: checkboxes
+    id: before-you-send
+    attributes:
+      label: Before you send
+      options:
+        - label: The benchmark says my report is exactly the same as the original one.
+          required: true
+        - label: I used only the Python standard library.
+          required: true
+        - label: I can explain why my version is faster.
+          required: true
